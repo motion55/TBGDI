@@ -1,0 +1,713 @@
+Open Watcom Linker Version 1.8
+Portions Copyright (c) 1985-2002 Sybase, Inc. All Rights Reserved.
+Created on:       11/10/25 14:42:32
+Executable Image: ..\..\..\bin\tbgdi.dll
+creating a Windows NT dynamic link library
+
+
+                        +------------+
+                        |   Groups   |
+                        +------------+
+
+Group                           Address              Size
+=====                           =======              ====
+
+.idata                          0040f000             00000b30
+DGROUP                          00410000             00004720
+
+
+
+                        +--------------+
+                        |   Segments   |
+                        +--------------+
+
+Segment                Class          Group          Address         Size
+=======                =====          =====          =======         ====
+
+BEGTEXT                CODE           AUTO           00401000        00000007
+_TEXT                  CODE           AUTO           00401010        0000d66f
+TRANSFER CODE          CODE           AUTO           0040e680        00000294
+.idata                 .idata         .idata         0040f000        00000b30
+_NULL                  BEGDATA        DGROUP         00410000        00000004
+_AFTERNULL             BEGDATA        DGROUP         00410004        00000000
+CONST                  DATA           DGROUP         00410004        000000c0
+CONST2                 DATA           DGROUP         004100c4        00000000
+_DATA                  DATA           DGROUP         004100c4        0000242c
+XIB                    DATA           DGROUP         004124f0        00000000
+XI                     DATA           DGROUP         004124f0        00000018
+XIE                    DATA           DGROUP         00412508        00000000
+YIB                    DATA           DGROUP         00412508        00000000
+YI                     DATA           DGROUP         00412508        00000018
+YIE                    DATA           DGROUP         00412520        00000000
+TIB                    DATA           DGROUP         00412520        00000000
+TI                     DATA           DGROUP         00412520        00000000
+TIE                    DATA           DGROUP         00412520        00000000
+DATA                   DATA           DGROUP         00412520        00000000
+_BSS                   BSS            DGROUP         00413000        00001715
+STACK                  STACK          DGROUP         00414720        00000000
+
+
+                        +----------------+
+                        |   Memory Map   |
+                        +----------------+
+
+* = unreferenced symbol
++ = symbol only referenced locally
+
+Address        Symbol
+=======        ======
+
+Module: .\obj\driver.obj(F:\TEMP\TBGDI\SRC\GDI\VDD\src\driver.c)
+004100c4       _IdleCounter
+00401010       _DllMain@12
+00401039+      _VDDInit@0
+0040104b+      _VDDDispatchCall@0
+00413000       _hInstance
+Module: .\obj\bitmap.obj(F:\TEMP\TBGDI\SRC\GDI\VDD\src\bitmap.c)
+004020e5       DrawBitmapRelative_
+Module: .\obj\grid.obj(F:\TEMP\TBGDI\SRC\GDI\VDD\src\grid.c)
+0040250f       DrawGridDots_
+004025f5       DrawGridDotsRelative_
+Module: .\obj\circle.obj(F:\TEMP\TBGDI\SRC\GDI\VDD\src\circle.c)
+00402713       DrawArcAbsolute_
+00402b66       DrawWideArcAbsolute32_
+00402e96       DrawCircleAbsolute_
+0040310a       DrawCircleRelative_
+0040313e+      DrawCirclePoint32_
+004031f7+      DrawCircleSector32_
+0040328e       DrawCircleAbsolute32_
+Module: .\obj\cursor.obj(F:\TEMP\TBGDI\SRC\GDI\VDD\src\cursor.c)
+0041019c+      _CursorStyle
+0041019d+      _CursorState
+0041019e+      _CursorScreenX
+004101a0+      _CursorScreenY
+00403bb2       InitCursor_
+00403bf9       UnloadCursor_
+00403c23       SetCursorState_
+00403e9a       SetCursorStyle_
+00403ec3       ZoomScroll_
+Module: .\obj\font.obj(F:\TEMP\TBGDI\SRC\common\src\font.c)
+004114c8       _BitmapFont
+00411bc8       _VectorFont
+00411fc8       _VectorFontIEEE
+Module: .\obj\line.obj(F:\TEMP\TBGDI\SRC\GDI\VDD\src\line.c)
+00404330       DrawWideLineAbsolute_
+00404356       DrawWideLineRelative_
+0040453d       DrawDashedLineAbsolute_
+0040459a       DrawDashedLineRelative_
+004045cd       DrawSolidLineAbsolute_
+0040462a       DrawSolidLineRelative_
+0040465d       DrawWideLineAbsolute32_
+004056d4       DrawLineFunction_
+Module: .\obj\rectngle.obj(F:\TEMP\TBGDI\SRC\GDI\VDD\src\rectngle.c)
+00413200       _hbmSavedRect
+00405beb       ClearRectangle_
+00405cdb       FillRectangle_
+00405eec       HighlightRectangle_
+00405fc4       SaveRectangle_
+004060c8       RestoreRectangle_
+004061c8       CopyRectangle_
+004120c8       _hdcSavedRect
+Module: .\obj\state.obj(F:\TEMP\TBGDI\SRC\GDI\VDD\src\state.c)
+0041320c+      _WindowStateStack
+004132ac+      _Palette
+004132bc       _WindowStartY32
+004132c0       _WindowStartX32
+004132c4       _WindowEndX32
+004132c8       _WindowEndY32
+004132cc       _TopOfWindowStateStack
+004132d0       _LineDrawingMode
+004132d4       _Scale32Div2
+004132d8       _Scale32
+004132dc       _WindowEndX
+004132de       _WindowEndY
+004132e0       _WindowOriginX
+004132e2       _WindowOriginY
+004132e4       _DrawingPositionX
+004132e6       _DrawingPositionY
+004132e8       _WindowStartY
+004132ea       _WindowStartX
+004132ec       _Scale
+004132ee       _MapMask
+004132ef       _CharSetSpecial
+00406290*      GetScreenResolution_
+004062b3       GetColor_
+004062d6       SetColor_
+00406368       GetScale_
+00406379       SetScale_
+004063b6       SetWindow_
+004063dc       SetWindowOrigin_
+004063f4       SaveWindowState_
+004064b4       RestoreWindowState_
+0040657a       SetWindow32_
+004065ae       MoveAbsolute_
+004065c6       MoveRelative_
+004065df       SetModeHighlight_
+0040668c       SetModeNormal_
+004066cf       SetModeXor_
+004120cc       _Zoom
+004120ce       _ZoomScrollX
+004120d0       _ZoomScrollY
+004120d2+      _MapMaskMap
+004120e2       _RGBPalette
+00412122+      _hPen
+004132f0       _Mode
+004132f1       _CharSetIEEE
+004132f2       _Color
+Module: .\obj\tbgdi.obj(F:\TEMP\TBGDI\SRC\common\src\tbgdi.c)
+00412128       _ResolutionX
+0041212a       _ResolutionY
+0041212c       _ResolutionMaxXY
+0041212e       _DriverInfoString
+Module: .\obj\text.obj(F:\TEMP\TBGDI\SRC\GDI\VDD\src\text.c)
+00406712       PrintDriverInfo_
+00406747       DrawFixedStringAbsolute_
+004067a7       DrawFixedStringRelative_
+004067cd       DrawVariableStringAbsolute_
+00406846       DrawVariableStringRelative_
+0040687b       DrawFixedTextAbsolute_
+004068a5       DrawFixedTextRelative_
+004068c5       DrawVariableTextAbsolute_
+0040691a       DrawVariableTextRelative_
+Module: .\obj\video.obj(F:\TEMP\TBGDI\SRC\GDI\VDD\src\video.c)
+004133f4       _rectMonitor
+0041215c       _bDelayDraw
+00412160       _RedrawTimer
+00412164+      _IdleTimer
+00412168+      _nDisplayCount
+00406eb0       InitVideo_
+00406fd5       ShutdownVideo_
+0040704a+      _WndMsgLoop@4
+00407583+      _WndProc@16
+004079d2+      OnSysKeyDown_
+00407bd5+      OnKeyDown_
+00407ccb+      GetShiftState_
+00407dc7+      GetNumPadScanCode_
+00407e02+      GetFunKeyScanCode_
+00407e3d       Translate_
+00407ea2       PutPixel_
+00407fd0       KeybrdServe_
+004080e6       MouseServe_
+0040824e+      CenterCursor_
+004082e3+      GetMouseCount_
+004083cf+      StartTimer_
+0040840a       _MonitorEnumProc@16
+0040847d       VideoInt10Serve_
+004084a4+      ZoomToggle_
+00413444       _hdcMemoryBuffer
+00413448       _hmMemoryBuffer
+0041344c       _hMonitor2Use
+00413450       _hKeyMouseEvent
+00413454       _hdcWindow
+00413458       _hdcScaledBuffer
+0041345c+      _hWnd
+Module: C:\WATCOM/lib386/nt\clib3r.lib(stk)
+00408531       __CHK
+00408541*      __STK
+00408560*      __STKOVERFLOW_
+00408570       __GRO
+00408590*      __alloca_probe
+Module: C:\WATCOM/lib386/nt\clib3r.lib(dstrt386)
+004085a4       __DLLstart_
+004085a4*      __DLLstartw_
+004085a4*      _DllMainCRTStartup@12
+004085a4*      _wDllMainCRTStartup@12
+Module: C:\WATCOM/lib386/nt\clib3r.lib(abs.c)
+00408600       abs_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(i8d)
+00408608       __I8D
+0040865d*      __U8D
+Module: C:\WATCOM/lib386/nt\clib3r.lib(i8m)
+004086ec       __I8M
+004086ec*      __U8M
+Module: C:\WATCOM/lib386/nt\clib3r.lib(sprintf.c)
+00408710       sprintf_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(xmsgwnt.c)
+00408740+      __exit_with_msg_
+004087a0       __fatal_runtime_error_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(mainwnt.c)
+00412278       ___TlsIndex
+0041227c       ___FirstThreadData
+00412280       ___GetThreadPtr
+00412284       __AccessFileH
+00412288       __ReleaseFileH
+0041228c       __AccessIOB
+00412290       __ReleaseIOB
+00412294       __AccessNHeap
+00412298       __AccessFHeap
+0041229c       __ReleaseNHeap
+004087d0*      __threadid_
+00408840+      __sig_null_rtn_
+00408850       __NTInit_
+00408a40       __NTFini_
+00408aa0*      __NTMainInit_
+00408b00       __exit_
+004122a0       __ReleaseFHeap
+004122a4       __AccessTDList
+004122a8       __ReleaseTDList
+004122ac       __AccessFList
+004122b0       __ReleaseFList
+004122b4       __ThreadExitRtn
+004122b8       ___sig_init_rtn
+004122bc       ___sig_fini_rtn
+004122c0+      ___process_fini
+00413468       ___Is_DLL
+Module: C:\WATCOM/lib386/nt\clib3r.lib(dmainwnt.c)
+00408b70       __LibMain@12
+Module: C:\WATCOM/lib386/nt\clib3r.lib(segdefns)
+00401003       ___begtext
+00410000*      __nullarea
+004124f0       __Start_XI
+00412508       __End_XI
+00412508       __Start_YI
+00412520       __End_YI
+Module: C:\WATCOM/lib386/nt\clib3r.lib(vsprintf.c)
+00408d40       vsprintf_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(enterdb.c)
+00408d60       __EnterWVIDEO_
+004122c4+      ___WD_Present
+Module: C:\WATCOM/lib386/nt\clib3r.lib(hdlman.c)
+004122c8+      ___NHandles
+004122cc+      ___OSHandles
+004122d0+      ___FakeHandles
+00408d90+      __growPOSIXHandles_
+00408e30+      __allocPOSIXHandle_
+00408ef0*      __freePOSIXHandle_
+00408f10       __getOSHandle_
+00408f30       __setOSHandle_
+00408f80+      __NTGetFakeHandle_
+00409000       __initPOSIXHandles_
+004090f0*      __set_handles_
+00409100*      _grow_handles_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(crwdata)
+00412320       __osmajor
+00412321       __osminor
+00412322       __osbuild
+00412324       __osver
+00412328       __winmajor
+0041232c       __winminor
+00412330       __winver
+004122ec       __LpDllName
+004122f0       __LpwCmdLine
+004122f4       __LpwPgmName
+004122f8       __LpwDllName
+004122e4       __LpCmdLine
+004122e8       __LpPgmName
+004122dc*      __dynend
+004122e0       __curbrk
+004122fc*      __STACKLOW
+00412300       __STACKTOP
+00412304*      __ASTACKSIZ
+00412308*      __ASTACKPTR
+0041230c*      __cbyte
+00412310*      __cbyte2
+00412314*      __child
+0041231a       __Envptr
+0041231e*      __Envseg
+00412318*      __no87
+00412334       ___FPE_handler
+Module: C:\WATCOM/lib386/nt\clib3r.lib(environ.c)
+00413a88       ___env_mask
+00413a8c       _environ
+00413a90       __wenviron
+Module: C:\WATCOM/lib386/nt\clib3r.lib(getmodfn.c)
+00409140       __lib_GetModuleFileNameW_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(strdup.c)
+004091e0       __clib_strdup_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(istable.c)
+00409220       __IsTable
+Module: C:\WATCOM/lib386/nt\clib3r.lib(ustrdup.c)
+00409321       __clib_wcsdup_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(nfree.c)
+00409350       free_
+00409360       _nfree_
+00413a94       ___MiniHeapFreeRover
+Module: C:\WATCOM/lib386/nt\clib3r.lib(excptwnt.c)
+00409ad0+      ___ReportException@4
+00409f20       __DefaultExceptionHandler_
+00409f60+      ___ExceptionFilter
+0040a170       __NewExceptionFilter_
+0040a1a0       __DoneExceptionFilter_
+00412338       ___oscode_check_func
+0041233c       ___raise_func
+00413a98*      _sw
+00413a9c+      ___ExceptionHandled
+00413a9d+      ___ReportInvoked
+Module: C:\WATCOM/lib386/nt\clib3r.lib(stklmwnt.c)
+0040a1e0       __init_stack_limits_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(initrtns.c)
+0040a260       __InitRtns
+0040a2b0       __FiniRtns
+Module: C:\WATCOM/lib386/nt\clib3r.lib(lmainwnt.c)
+0040a310       _LibMain@12
+Module: C:\WATCOM/lib386/nt\clib3r.lib(rdllmwnt.c)
+00412354       __pRawDllMain
+Module: C:\WATCOM/lib386/nt\clib3r.lib(mthread.c)
+0040a4e0+      __CloseSemaphore_
+0040a4f0+      __AccessSemaphore_
+0040a550+      __ReleaseSemaphore_
+0040a5b0+      __AccessIOB_
+0040a5c0+      __ReleaseIOB_
+0040a5d0+      __AccessFileH_
+0040a5e0+      __ReleaseFileH_
+0040a5f0+      __AccessNHeap_
+0040a600+      __ReleaseNHeap_
+0040a610+      __AccessFHeap_
+0040a620+      __ReleaseFHeap_
+0040a630+      __AccessTDList_
+0040a640+      __ReleaseTDList_
+0040a650+      __AccessFList_
+0040a660+      __ReleaseFList_
+0040a670+      __MultipleThread_
+0040a6d0       __AllocInitThreadData_
+0040a720       __FreeInitThreadData_
+0040a730       __NTThreadInit_
+0040a7c0       __NTAddThread_
+0040a810       __NTRemoveThread_
+0040a880       __InitMultipleThread_
+00412358+      ___AccessSema4
+0041235c+      ___ReleaseSema4
+00412360+      ___CloseSema4
+Module: C:\WATCOM/lib386/nt\clib3r.lib(ddgrpwnt.c)
+0040ab30       __disallow_single_dgroup_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(cinit.c)
+0040ac00       __CommonInit_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(dosseg)
+00001234       __DOSseg__
+Module: C:\WATCOM/lib386/nt\clib3r.lib(prtf.c)
+0040ac10       __prtf_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(nmalloc.c)
+0040b900       malloc_
+0040b910       _nmalloc_
+00412364       ___nheapbeg
+00412368       ___MiniHeapRover
+0041236c       ___LargestSizeB4MiniHeapRover
+Module: C:\WATCOM/lib386/nt\clib3r.lib(seterrno.c)
+0040ba0a       __set_errno_
+0040ba18*      __set_EDOM_
+0040ba26*      __set_ERANGE_
+0040ba34*      __set_EINVAL_
+0040ba47*      __set_doserrno_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(nrealloc.c)
+0040ba60       realloc_
+0040ba70+      _nrealloc_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(iomode.c)
+0040baf0       __GetIOMode_
+0040bb10*      __SetIOMode_nogrow_
+00412370       ___NFiles
+00412374       ___init_mode
+004123c4       ___io_mode
+Module: C:\WATCOM/lib386/nt\clib3r.lib(stiomode.c)
+0040bb30       __grow_iomode_
+0040bc00+      __shrink_iomode_
+0040bc40       __SetIOMode_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(setenvp.c)
+0040bcb0       __setenvp_
+0040bd70       __freeenvp_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(ustrlen.c)
+0040bdbd       wcslen_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(memcpy.c)
+0040bdd0       memcpy_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(mem.c)
+0040bdf0       __MemAllocator
+0040bea0       __MemFree
+Module: C:\WATCOM/lib386/nt\clib3r.lib(conutwnt.c)
+0040bff0*      __NTRealKey_
+0040c0a0*      __NTConsoleInput_
+0040c0b0       __NTConsoleOutput_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(fclex387.c)
+0040c0c0       _ClearFPE_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(signlwnt.c)
+004123d0+      __SignalTable
+0040c0d0+      __SetSignalFunc_
+0040c120+      __GetSignalFunc_
+0040c150+      __GetSignalOSCode_
+0040c180+      __CheckSignalExCode_
+0040c2c0+      __sigabort_
+0040c2d0       __sigfpe_handler_
+0040c320*      signal_
+0040c3b0+      raise_
+0040c420+      __SigInit_
+0040c470+      __SigFini_
+0040c4b0+      __sig_init_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(calloc.c)
+0040c4d0       calloc_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(trdlist.c)
+0040c540       __GetThreadData_
+0040c590       __ReallocThreadData_
+0040c690       __AddThreadData_
+0040c710       __RemoveThreadData_
+0040c770*      __ResizeThreadDataList_
+0040c7a0       __FreeThreadDataList_
+0040c7d0*      __ActiveThreads_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(mthrdini.c)
+0040c7f0       __InitThreadData_
+0041243c       ___ThreadDataSize
+Module: C:\WATCOM/lib386/nt\clib3r.lib(trdalloc.c)
+0040c820       __FiniThreadProcessing_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(nheapmin.c)
+0040c830       _heapshrink_
+0040c840*      _heapmin_
+0040c850*      _nheapmin_
+0040c910       _nheapshrink_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(wctomb.c)
+0040c950       wctomb_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(itoa.c)
+0040c990+      utoa_
+0040c9e0       itoa_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(strupr.c)
+0040ca10       strupr_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(noefgfmt.c)
+00412440       ___EFG_printf
+00412444*      ___EFG_scanf
+Module: C:\WATCOM/lib386/nt\clib3r.lib(lltoa.c)
+0040ca80       ulltoa_
+0040caf0*      lltoa_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(ltoa.c)
+0040cb20       ultoa_
+0040cb70*      ltoa_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(mbisdbcs.c)
+00414610       ___IsDBCS
+Module: C:\WATCOM/lib386/nt\clib3r.lib(mbislead.c)
+0040cba0*      _ismbblead_
+00414614       ___MBCSIsTable
+Module: C:\WATCOM/lib386/nt\clib3r.lib(nmemneed.c)
+0040cbc0       __nmemneed_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(grownear.c)
+0040cd30       __ExpandDGROUP_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(nmsize.c)
+0040cd50*      _msize_
+0040cd60       _nmsize_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(nexpand.c)
+0040cd70*      _expand_
+0040cd80+      __HeapManager_expand_
+0040cf30       _nexpand_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(memset.c)
+0040cf80       memset_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(iomodtty.c)
+0040cfa0       __ChkTTYIOMode_
+0040cff0*      __IOMode_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(dofilstr.c)
+0040d030       __ParsePosixHandleStr_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(clearenv.c)
+0040d150       clearenv_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(abort.c)
+0040d1f5*      abort_
+0040d210       __terminate_
+00412448       ___abort
+Module: C:\WATCOM/lib386/nt\clib3r.lib(register.c)
+0040d240       __initthread_
+0040d250*      _beginthread_
+0040d260       _endthread_
+0040d270*      __RegisterThreadData_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(mbinit.c)
+0040d2ee       __mbinit_
+00412458       ___MBCodePage
+Module: C:\WATCOM/lib386/nt\clib3r.lib(alphabet.c)
+0041009c       ___Alphabet
+Module: C:\WATCOM/lib386/nt\clib3r.lib(amblksiz.c)
+0041245c       __amblksiz
+Module: C:\WATCOM/lib386/nt\clib3r.lib(heapen.c)
+0040d3e0*      _heapenable_
+00412460       ___heap_enabled
+Module: C:\WATCOM/lib386/nt\clib3r.lib(__stos)
+0040d410       __STOSB
+0040d447*      __STOSD
+Module: C:\WATCOM/lib386/nt\clib3r.lib(isattwnt.c)
+0040d4c0       isatty_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(getenv.c)
+0040d4e0       getenv_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(strncpy.c)
+0040d570       strncpy_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(strtol.c)
+0040d7d0*      strtoul_
+0040d7e0       strtol_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(putenv.c)
+0040d7f0       putenv_
+0040da80       __putenv_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(thredwnt.c)
+0040dcb0       __CBeginThread_
+0040dd50       __CEndThread_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(mbterm.c)
+0040dd90       _mbterm_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(mbsnextc.c)
+0040ddd0       _mbsnextc_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(mbcupper.c)
+0040de10       _mbctoupper_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(mbsinc.c)
+0040de40       _mbsinc_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(tolower.c)
+0040de70       tolower_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(mbschr.c)
+0040de80       _mbschr_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(mbslen.c)
+0040dee0       _mbslen_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(mbstowcs.c)
+0040df10       mbstowcs_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(uputenv.c)
+0040df90*      _wputenv_
+0040e1b0       __wputenv_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(toupper.c)
+0040e2b0       toupper_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(memmove.c)
+0040e2c0       memmove_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(stackwnt.c)
+0040e320       stackavail_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(mbconv.c)
+0040e330       _mbvtop_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(mbclen.c)
+0040e350       _mbclen_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(mbccmp.c)
+0040e380       _mbccmp_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(mbtowc.c)
+0040e3c0       mbtowc_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(ustrchr.c)
+0040e451       wcschr_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(setenvar.c)
+0040e470       __lib_SetEnvironmentVariableW_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(crtwenv.c)
+0040e560       __create_wide_environment_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(wcstombs.c)
+0040e5d0       wcstombs_
+Module: C:\WATCOM/lib386/nt\clib3r.lib(utoupper.c)
+0040e66f       towupper_
+
+
+                        +----------------------+
+                        |   Imported Symbols   |
+                        +----------------------+
+
+Symbol                              Module
+======                              ======
+
+_setCF@4                            ntvdm.exe
+_getBX@0                            ntvdm.exe
+_getDI@0                            ntvdm.exe
+_getES@0                            ntvdm.exe
+_VdmMapFlat@12                      ntvdm.exe
+_setAX@4                            ntvdm.exe
+_SetEvent@4                         KERNEL32.DLL
+_EnumDisplayMonitors@16             USER32.DLL
+_GetSystemMetrics@4                 USER32.DLL
+_MessageBoxA@16                     USER32.DLL
+_SetPixel@16                        GDI32.DLL
+_WaitForSingleObject@8              KERNEL32.DLL
+_BitBlt@36                          GDI32.DLL
+_ReleaseMutex@4                     KERNEL32.DLL
+_CreateCompatibleDC@4               GDI32.DLL
+_CreateCompatibleBitmap@12          GDI32.DLL
+_SelectObject@8                     GDI32.DLL
+_DeleteDC@4                         GDI32.DLL
+_DeleteObject@4                     GDI32.DLL
+_SetROP2@8                          GDI32.DLL
+_StretchBlt@44                      GDI32.DLL
+_MoveToEx@16                        GDI32.DLL
+_LineTo@12                          GDI32.DLL
+_CreatePen@12                       GDI32.DLL
+_SetBkMode@8                        GDI32.DLL
+_GetStockObject@4                   GDI32.DLL
+_FillRect@12                        USER32.DLL
+_CreateSolidBrush@4                 GDI32.DLL
+_InvertRect@8                       USER32.DLL
+_GetDeviceCaps@8                    GDI32.DLL
+_LoadIconA@8                        USER32.DLL
+_LoadCursorA@8                      USER32.DLL
+_RegisterClassA@4                   USER32.DLL
+_CreateEventA@16                    KERNEL32.DLL
+_CreateThread@24                    KERNEL32.DLL
+_CloseHandle@4                      KERNEL32.DLL
+_PostMessageA@16                    USER32.DLL
+_UnregisterClassA@8                 USER32.DLL
+_CreateWindowExA@48                 USER32.DLL
+_GetDC@4                            USER32.DLL
+_DestroyWindow@4                    USER32.DLL
+_GetClientRect@8                    USER32.DLL
+_GetWindowRect@8                    USER32.DLL
+_MoveWindow@24                      USER32.DLL
+_GetForegroundWindow@0              USER32.DLL
+_GetWindowThreadProcessId@8         USER32.DLL
+_GetCurrentThreadId@0               KERNEL32.DLL
+_AttachThreadInput@12               USER32.DLL
+_ShowWindow@8                       USER32.DLL
+_UpdateWindow@4                     USER32.DLL
+_SetForegroundWindow@4              USER32.DLL
+_SetFocus@4                         USER32.DLL
+_CreateMutexA@12                    KERNEL32.DLL
+_ShowCursor@4                       USER32.DLL
+_GetMessageA@16                     USER32.DLL
+_TranslateMessage@4                 USER32.DLL
+_DispatchMessageA@4                 USER32.DLL
+_ReleaseDC@8                        USER32.DLL
+_PostQuitMessage@4                  USER32.DLL
+_BeginPaint@8                       USER32.DLL
+_EndPaint@8                         USER32.DLL
+_ResetEvent@4                       KERNEL32.DLL
+_DefWindowProcA@16                  USER32.DLL
+_GetAsyncKeyState@4                 USER32.DLL
+_SetCursorPos@8                     USER32.DLL
+_GetCursorPos@4                     USER32.DLL
+_SetTimer@16                        USER32.DLL
+_Beep@8                             KERNEL32.DLL
+_GetStdHandle@4                     KERNEL32.DLL
+_WriteFile@20                       KERNEL32.DLL
+_GetEnvironmentStringsA@0           KERNEL32.DLL
+_GetVersion@0                       KERNEL32.DLL
+_GetModuleFileNameA@12              KERNEL32.DLL
+_GetCommandLineA@0                  KERNEL32.DLL
+_GetCommandLineW@0                  KERNEL32.DLL
+_FreeEnvironmentStringsA@4          KERNEL32.DLL
+_GetModuleHandleA@4                 KERNEL32.DLL
+_ExitProcess@4                      KERNEL32.DLL
+_SetStdHandle@8                     KERNEL32.DLL
+_GetModuleFileNameW@12              KERNEL32.DLL
+_MultiByteToWideChar@24             KERNEL32.DLL
+_LoadLibraryA@4                     KERNEL32.DLL
+_GetProcAddress@8                   KERNEL32.DLL
+_SetUnhandledExceptionFilter@4      KERNEL32.DLL
+_UnhandledExceptionFilter@4         KERNEL32.DLL
+_VirtualQuery@12                    KERNEL32.DLL
+_InitializeCriticalSection@4        KERNEL32.DLL
+_DeleteCriticalSection@4            KERNEL32.DLL
+_EnterCriticalSection@4             KERNEL32.DLL
+_LeaveCriticalSection@4             KERNEL32.DLL
+_GetLastError@0                     KERNEL32.DLL
+_TlsGetValue@4                      KERNEL32.DLL
+_SetLastError@4                     KERNEL32.DLL
+_TlsAlloc@0                         KERNEL32.DLL
+_TlsFree@4                          KERNEL32.DLL
+_TlsSetValue@8                      KERNEL32.DLL
+_CreateFileA@28                     KERNEL32.DLL
+_SetConsoleCtrlHandler@8            KERNEL32.DLL
+_VirtualFree@12                     KERNEL32.DLL
+_WideCharToMultiByte@32             KERNEL32.DLL
+_VirtualAlloc@16                    KERNEL32.DLL
+_GetACP@0                           KERNEL32.DLL
+_GetOEMCP@0                         KERNEL32.DLL
+_GetCPInfo@8                        KERNEL32.DLL
+_GetFileType@4                      KERNEL32.DLL
+_SetEnvironmentVariableA@8          KERNEL32.DLL
+_ResumeThread@4                     KERNEL32.DLL
+_ExitThread@4                       KERNEL32.DLL
+_CharUpperA@4                       USER32.DLL
+_SetEnvironmentVariableW@8          KERNEL32.DLL
+
+
+                        +--------------------+
+                        |   Libraries Used   |
+                        +--------------------+
+
+C:\WATCOM/lib386/nt\kernel32.lib
+C:\WATCOM/lib386/nt\user32.lib
+C:\WATCOM/lib386/nt\gdi32.lib
+.\lib\ntvdm.lib
+C:\WATCOM/lib386/nt\clib3r.lib
+
+
+                        +-----------------------+
+                        |   Linker Statistics   |
+                        +-----------------------+
+
+Stack size:  0000 (0.)
+Memory size:  00012b64 (76644.)
+Entry point address: 004085a4
+Link time: 00:00.80
